@@ -8,7 +8,7 @@ let exercises = [
     },
     {
         name:'deadlift',
-        weight: 100,
+        weight: 110,
         previousWeight:95,
     },
     {
